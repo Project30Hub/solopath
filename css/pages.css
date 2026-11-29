@@ -97,3 +97,13 @@
 .fb figcaption{display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;padding:12px 18px;border-top:var(--bd);font-size:.9rem}
 .fb figcaption b{font-family:'Bagel Fat One','DM Sans',sans-serif;font-weight:400;font-size:1.15rem}
 @media(min-width:900px){.fb-grid{grid-template-columns:repeat(2,1fr)}.fb:first-child{grid-column:1/-1}}
+
+/* PHOTO-FRAMES: product photos sit in a white frame so every shirt colour stays clearly visible */
+.card-img{padding:10px;display:flex}
+.card-img img{width:100%;height:100%;object-fit:contain;padding:0;mix-blend-mode:normal;background:#fff;border:2px solid var(--navy);border-radius:16px}
+.card:hover .card-img img{transform:scale(1.02) rotate(0)}
+.pv-img{padding:12px;display:flex}
+.pv-img img{width:100%;height:100%;object-fit:contain;padding:0;mix-blend-mode:normal;background:#fff;border:2px solid var(--navy);border-radius:20px}
+.look{padding:10px;display:flex}
+.look img{width:100%;height:100%;object-fit:contain;padding:0;mix-blend-mode:normal;background:#fff;border:2px solid var(--navy);border-radius:16px}
+.look-cap{left:18px;right:18px;bottom:18px}
